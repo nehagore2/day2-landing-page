@@ -13,5 +13,5 @@ A responsive company landing page built with HTML5 and CSS3.
  Live Demo
 https://nehagore2.github.io/day2-landing-page/
 
- Screenshot
-![Website Screenshot](screenshot.png)
+Screenshot
+![Homepage](screenshots/Homepage.png)
