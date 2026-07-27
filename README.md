@@ -1,4 +1,4 @@
-# day2-landing-page
+# Company Landing Page - HTML &CSS
 
 A responsive company landing page built with HTML5 and CSS3.
 
