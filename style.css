@@ -1,0 +1,38 @@
+/* 1. Basic Reset + Selectors */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: Arial; line-height: 1.6; }
+
+/* 2. HEADER with FLEXBOX */
+header { 
+  display: flex; /* Flexbox */
+  justify-content: space-between; 
+  padding: 20px; 
+  background: #09a5de; 
+  color: rgb(246, 245, 245); 
+}
+nav a { color: rgb(246, 244, 244); margin: 0 10px; text-decoration: none; }
+
+/* 3. HERO SECTION */
+.hero { text-align: center; padding: 80px 20px; background: #0cc3e317; }
+
+/* 4. SERVICES with GRID */
+.service-box { 
+  display: grid; /* Grid */
+  grid-template-columns: repeat(3, 1fr); /* 3 columns */
+  gap: 20px; 
+  padding: 40px; 
+}
+.card { border: 1px solid #0e0e0e; padding: 20px; text-align: center; }
+
+/* 5. CONTACT FORM */
+form { display: flex; flex-direction: column; gap: 10px; max-width: 400px; margin: auto; padding: 40px 20px; }
+input, textarea, button { padding: 10px; }
+
+/* 6. FOOTER */
+footer { text-align: center; padding: 20px; background: #e93939; color: white; }
+
+/* 7. RESPONSIVE DESIGN */
+@media (max-width: 768px) {
+  .service-box { grid-template-columns: 1fr; } /* 1 column on mobile */
+  header { flex-direction: column; text-align: center; }
+}
